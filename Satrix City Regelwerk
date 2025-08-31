@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satrix City | Regelwerk</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #0d0d0d;
+      color: #f2f2f2;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #b30000, #1a1a1a);
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.7);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      color: #fff;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #f2f2f2;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ff1a1a;
+    }
+
+    .hero {
+      background: url('https://i.imgur.com/0j2Z8jP.jpeg') center/cover no-repeat;
+      height: 40vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.7);
+    }
+
+    .hero h2 {
+      position: relative;
+      z-index: 2;
+      color: #ff3333;
+      font-size: 3rem;
+      text-align: center;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h3 {
+      color: #ff3333;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+      border-left: 5px solid #b30000;
+      padding-left: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      background: #1a1a1a;
+      margin: 8px 0;
+      padding: 12px 15px;
+      border-left: 4px solid #b30000;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1a1a1a;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📜 Satrix City – Regelwerk</h1>
+    <nav>
+      <a href="#allgemein">Allgemein</a>
+      <a href="#ingame">Ingame</a>
+      <a href="#kommunikation">Kommunikation</a>
+      <a href="#fraktionen">Fraktionen</a>
+      <a href="#fahrzeuge">Fahrzeuge & Waffen</a>
+      <a href="#wirtschaft">Wirtschaft</a>
+      <a href="#team">Team</a>
+      <a href="#whitelist">Whitelist</a>
+      <a href="#discord">Discord</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Willkommen bei Satrix City</h2>
+  </div>
+
+  <section id="intro">
+    <p>Willkommen bei <strong>Satrix City</strong> – deinem Ort für realistisches und spannendes Roleplay!  
+    Um ein faires und unterhaltsames Spiel für alle zu gewährleisten, gelten folgende Regeln, an die sich jeder Spieler halten muss.</p>
+  </section>
+
+  <section id="allgemein">
+    <h3>1. 🔰 Allgemeine Regeln</h3>
+    <ul>
+      <li>Mindestalter: 16 Jahre (Ausnahmen nur mit Whitelist).</li>
+      <li>Netiquette: Freundlicher Umgangston gegenüber allen Spielern & Teammitgliedern.</li>
+      <li>Beleidigungen, Diskriminierung, Rassismus & toxisches Verhalten sind strikt untersagt.</li>
+      <li>Meta-Gaming (Infos aus Discord/Twitch o. ä. im RP nutzen) ist verboten.</li>
+      <li>Power-RP (anderen Spielern Handlungen aufzwingen) ist untersagt.</li>
+      <li>Fail-RP (unlogisches Verhalten gegen die RP-Welt) wird nicht toleriert.</li>
+      <li>Fear-RP muss eingehalten werden – dein Leben ist kostbar, handle entsprechend!</li>
+    </ul>
+  </section>
+
+  <section id="ingame">
+    <h3>2. 🎮 Ingame-Regeln</h3>
+    <ul>
+      <li>RDM (Random Deathmatch) ist verboten.</li>
+      <li>VDM (Vehicle Deathmatch) nur mit RP-Grundlage.</li>
+      <li>Combat Logging ist untersagt.</li>
+      <li>AFK in RP-Situationen ist nicht erlaubt.</li>
+      <li>Third-Person Abuse & Sichtausnutzung ist untersagt.</li>
+    </ul>
+  </section>
+
+  <section id="kommunikation">
+    <h3>3. 💬 Kommunikation</h3>
+    <ul>
+      <li>Voice-Chat ist Pflicht.</li>
+      <li>Nutze Ingame-Voice realistisch – schreien, flüstern etc.</li>
+      <li>OOC nur in Notfällen – nutze /ooc oder /report.</li>
+      <li>Soundboards, Stimmverzerrer und Musik sind verboten.</li>
+    </ul>
+  </section>
+
+  <section id="fraktionen">
+    <h3>4. 🚔 Fraktionen</h3>
+    <ul>
+      <li><strong>Staatlich (LSPD, LSMD, Justiz):</strong> Vorbildfunktion, Equipment nicht privat verwenden/verkaufen.</li>
+      <li><strong>Illegale Fraktionen:</strong> Glaubwürdiges Auftreten, Überfälle/Entführungen nur mit RP-Grundlage.</li>
+      <li>Waffen nur über illegale Verbindungen.</li>
+      <li>Gangwars nur mit Absprache & Adminfreigabe.</li>
+    </ul>
+  </section>
+
+  <section id="fahrzeuge">
+    <h3>5. 🚗 Fahrzeuge & Waffen</h3>
+    <ul>
+      <li>Keine Supersportwagen ohne RP-Begründung.</li>
+      <li>Illegale Waffen nur über Schwarzmarkt oder RP-Routen.</li>
+      <li>Drive-Bys nur mit triftigem RP-Grund.</li>
+      <li>Tuning realistisch halten.</li>
+    </ul>
+  </section>
+
+  <section id="wirtschaft">
+    <h3>6. 💵 Wirtschaft & Items</h3>
+    <ul>
+      <li>Kein Item-/Geldtransfer ohne RP-Hintergrund.</li>
+      <li>Bugusing, Duping oder Glitching = Bann.</li>
+      <li>Geldwäsche & Drogenverkauf nur über RP-Mechaniken.</li>
+    </ul>
+  </section>
+
+  <section id="team">
+    <h3>7. 🧑‍⚖️ Team & Sanktionen</h3>
+    <ul>
+      <li>Den Anweisungen des Teams ist Folge zu leisten.</li>
+      <li>Reports & Beschwerden sachlich über Ticketsystem oder /report.</li>
+      <li>Verstöße = Verwarnungen, Kicks, Bans oder Permanent Banns.</li>
+    </ul>
+  </section>
+
+  <section id="whitelist">
+    <h3>8. 🧾 Whitelist & Charaktere</h3>
+    <ul>
+      <li>Maximal 2 aktive Charaktere pro Spieler.</li>
+      <li>Jeder Charakter braucht eine Hintergrundstory.</li>
+      <li>Whitelist ist Pflicht.</li>
+    </ul>
+  </section>
+
+  <section id="discord">
+    <h3>9. 📢 Discord & Externe Kommunikation</h3>
+    <ul>
+      <li>Discord-Beitritt ist Pflicht.</li>
+      <li>Abwerbung = sofortiger Bann.</li>
+      <li>Streamsniping ist verboten.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>10. ⚠️ Regellücken</h3>
+    <p>Situationen, die nicht eindeutig geregelt sind, werden vom Team im Sinne des fairen Roleplays entschieden.</p>
+  </section>
+
+  <section>
+    <h3>11. 🛡️ Unantastbarkeit</h3>
+    <p>Die Unantastbarkeit gilt für: <strong>LSMD, LSFD, Mechaniker, Taxi</strong>.</p>
+  </section>
+
+  <section>
+    <h3>📌 Abschließendes</h3>
+    <p>Durch das Betreten von <strong>Satrix City</strong> erklärst du dich mit diesen Regeln einverstanden.  
+    Unwissenheit schützt nicht vor Strafe. Bleib fair, spiele ehrlich und habe Spaß im RP!</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Satrix City | Regelwerk
+  </footer>
+</body>
+</html>
